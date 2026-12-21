@@ -167,3 +167,4 @@
 {"fetched_at_myt": "2026-12-21T01:37:01+08:00", "status": "unchanged", "sha256": "28192a29b9b414b082609b77e5e7111259ed258d0cdc92962fbce80e62219467", "records": 5, "file": null, "error": null}
 {"fetched_at_myt": "2026-12-21T06:01:54+08:00", "status": "unchanged", "sha256": "28192a29b9b414b082609b77e5e7111259ed258d0cdc92962fbce80e62219467", "records": 5, "file": null, "error": null}
 {"fetched_at_myt": "2026-12-21T14:40:51+08:00", "status": "changed", "sha256": "716d4558211b59c512e8037e2d74f9a862109fff7cf4a22ab1b2289d5455d849", "records": 5, "file": "date=2026-12-21/fetched_at=144051.json.gz", "error": null}
+{"fetched_at_myt": "2026-12-22T00:28:44+08:00", "status": "changed", "sha256": "c3076d7276f26ae1d76e873c5e8324803e33183f083eb76477bb455c65f271b3", "records": 4, "file": "date=2026-12-22/fetched_at=002844.json.gz", "error": null}
